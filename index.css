@@ -1,0 +1,253 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.head{
+    color: darkcyan;
+    font-weight: 900;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+.photo{
+    margin-left: 1000px;
+    font-size: 20px;
+}
+
+.photo2{
+    margin-left: 20px;
+      font-size: 20px;
+}
+
+.photo3{
+    margin-left: 20px;
+
+
+      font-size: 20px;
+}
+
+.photo4{
+    margin-left: 20px;
+      font-size: 20px;
+}
+.photo{
+text-decoration:  5px underline blue ;
+
+
+  
+}
+
+.photo2:visited{
+text-decoration: 5px underline red;
+
+  
+  
+}
+
+.photo2:active{
+text-decoration: underline;
+
+    color: red;
+}
+
+.photo3:visited{
+text-decoration: underline;
+
+    color: pink;
+  
+}
+
+.photo3:active{
+text-decoration: underline;
+
+    color: pink;
+}
+
+
+.photo4:visited{
+text-decoration: underline;
+
+    color: black;
+  
+}
+
+.photo4:active{
+text-decoration: underline;
+
+    color:black;
+}
+.work{
+    position: absolute;
+    left: 620px;
+    top: 185px;
+}
+input{
+    padding: 15px;
+padding-right: 100px;
+padding-bottom: 20px;
+color: cadetblue;
+}
+.q{
+    padding: 14PX ;
+  margin-right: 20px;
+    position: absolute;
+    left: 900px;
+    top: 185px;
+    background-color: darkcyan;
+   color: antiquewhite;
+ 
+}
+.page
+{
+    margin-left: 700px;
+    color: darkcyan;
+    display: inline-block;
+}
+.pages{
+    margin-left: 1000px;
+  display: inline-block;
+  position: absolute;
+  top: 410px;
+  left: 500px;
+}
+.button{
+    font-size: 16px;
+    padding: 4px 4px 4px 4px;
+
+}
+.one{
+    border: 7px solid white;
+}
+figure{
+display: inline-block;
+}
+.fig{
+    margin-left: 180px;
+    color: grey;
+}
+span{
+    color: grey;
+}
+.pre{
+    background-color: darkcyan;
+    color: white;
+    font-size: 15px;
+    font-style: normal;
+    text-align: center;
+    text-transform: capitalize;
+    border: 9px  solid darkcyan;
+padding: 20px;
+border-radius: 4px;
+
+}
+.pres{
+    
+    background-color: darkcyan;
+    color: white;
+    font-size: 15px;
+    font-style: normal;
+    text-align: center;
+    text-transform: capitalize;
+    border: 9px  solid darkcyan;
+margin-left: 400px;
+margin-top: 10px;
+border-radius: 4px;
+padding: 20px;
+
+
+}
+.next{
+    border: 6px solid white;
+    padding: 20px;
+    margin-left: 500px;
+    background-color: darkcyan;
+}
+.two{
+    
+    border: 6px solid white;
+    padding: 20px;
+    margin-left: 30px;
+    border-radius: 10px;
+    background-color: lightgrey;
+}
+.two:hover{
+    background-color: darkcyan;
+}
+.footer{
+    width: 1600px;
+    height: 350px;
+    background-color:lightgrey;
+}
+.about{
+    text-transform: capitalize;
+   color: darkcyan;
+font-weight: 900;
+font-size: 20px;
+margin-left: 20px;
+
+
+}
+.para{
+    color: grey;
+ text-align: start;
+    word-spacing: 4px;
+    display: inline-block;
+    margin-left: 20PX;
+}
+
+.span{
+    color: blue;
+    font-size: 20px;
+}
+.copy{
+  margin-top: 134px;
+      color: grey;
+
+
+}
+ul{
+    display: inline-block;
+     color: grey;
+     list-style-type: none;
+     text-align: start;
+     position: absolute;
+     left: 900px;
+ 
+
+}
+.our{
+    
+    text-transform: capitalize;
+   color: darkcyan;
+font-weight: 900;
+font-size: 30px;
+}
+.insta{
+    border: 10px solid white;
+    background-color: white;
+    text-decoration: none;
+     margin-left: 20px;
+    position: relative;
+    left: 1095px;
+bottom: 250px;
+} 
+.policy{
+    color: grey;
+    position:absolute;
+    left: 900px;
+top: 2040px;
+}
+.term{
+    
+    color: grey;
+    position:absolute;
+    left: 900px;
+top: 2020px;
+
+}
+.design{
+    
+    color: grey;
+    position:absolute;
+    left: 900px;
+top: 2070px;
+}
